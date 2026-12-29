@@ -7,6 +7,8 @@ En gemensam lista över Magellos skills. Du lägger till en adress en gång och 
 | Magello design (`magello-design`) | Lär Claude hur Magello ser ut och låter | [design-guidelines](https://github.com/magello-group/design-guidelines) |
 | cv-compact | Kortar ner långa konsult-CV:n, både sidor och filstorlek | [cv-compact](https://github.com/magello-group/cv-compact) |
 
+[![Spela instruktionsfilmen: Installera Magellos skills i Claude](film/stillbild.png)](film/installera-magellos-skills.mp4)
+
 **[Se instruktionsfilmen (58 sekunder, med musik)](film/installera-magellos-skills.mp4)**
 
 ## Installera i Claude-appen
