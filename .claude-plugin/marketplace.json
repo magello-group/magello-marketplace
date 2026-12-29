@@ -1,0 +1,17 @@
+{
+  "name": "magello",
+  "description": "Magellos skills för Claude",
+  "owner": { "name": "Magello" },
+  "plugins": [
+    {
+      "name": "magello-design",
+      "source": { "source": "git-subdir", "url": "https://github.com/magello-group/design-guidelines.git", "path": "plugins/magello-design" },
+      "description": "Magellos designspråk, formspråk och språk och ton: färger, typsnitt, former, mallar och regler för presentationer, dokument, webb, bilder och text."
+    },
+    {
+      "name": "cv-compact",
+      "source": { "source": "url", "url": "https://github.com/magello-group/cv-compact.git" },
+      "description": "Kortar ner långa Magello-CV:n, både sidor och filstorlek."
+    }
+  ]
+}
